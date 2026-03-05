@@ -1,0 +1,83 @@
+Notice d’utilisation – EBatch
+
+1 Présentation
+
+E-Batch est un programme permettant de créer, modifier et gérer des scripts Batch (bat)
+Il utilise un lanceur Batch et une interface graphique basée sur PowerShell et Windows Forms
+
+Le programme permet notamment :
+
+ créer des scripts Batch
+ modifier des fichiers existants
+ gérer un dossier d’actions
+ éditer du code dans une interface graphique
+
+Version : 204
+
+2 Installation
+
+1 Télécharger le fichier E-Batch.bat
+2 Placer le fichier dans un dossier de votre choix
+3 Lancer le fichier avec un double clic
+
+Lors du premier lancement, le programme crée automatiquement le dossier :
+
+E-Batch/action
+Ce dossier sert à stocker les scripts
+
+3 Lancement du programme
+
+1 Exécuter E-Batch.bat
+2 Une console s’ouvre avec l’écran de démarrage
+3 L’interface graphique E-Batch se lance automatiquement
+
+4 Fonctionnalités principales
+
+ Création de script
+
+Permet de créer un nouveau fichier Batch
+
+ Édition de script
+
+Ouvre un script existant pour le modifier
+
+ Sauvegarde
+
+Permet d’enregistrer les modifications effectuées
+
+ Recherche dans le code
+
+Fonction permettant de trouver un mot ou une commande dans le script
+
+
+ 5 Dossier d’actions
+
+Tous les scripts sont stockés dans :
+
+E-Batch/action
+
+Le programme utilise ce dossier pour organiser les fichiers
+
+ 6 Compatibilité
+
+Systèmes compatibles :
+
+ Windows 10
+ Windows 11
+
+Composants nécessaires :
+
+ PowerShell
+ NET Framework
+ Windows Forms
+
+ 7 Dépannage
+
+Si le programme ne se lance pas :
+
+1 Vérifier que PowerShell est activé
+2 Lancer le script avec clic droit → exécuter en tant qu’administrateur
+3 Vérifier que l’antivirus ne bloque pas le script
+
+
+
